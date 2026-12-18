@@ -127,6 +127,7 @@ class ModelProviderConfig {
     'anthropic': ['claude-sonnet-4-20250514', 'claude-opus-4-20250514'],
     'gemini': ['gemini-2.5-pro', 'gemini-2.5-flash'],
     'openrouter': ['openai/gpt-5', 'anthropic/claude-sonnet-4'],
+    'aimlapi': ['openai/gpt-4.1-mini', 'google/gemini-2.5-flash'],
     'deepseek': ['deepseek-chat', 'deepseek-reasoner'],
     'qwen': ['qwen-max', 'qwen-plus'],
     'kimi': ['kimi-k2-0711-preview'],
@@ -205,6 +206,7 @@ class ModelProviderConfig {
       protocol: Protocol.gemini,
     ),
     ModelProviderConfig('openrouter', 'https://openrouter.ai/api/v1'),
+    ModelProviderConfig('aimlapi', 'https://api.aimlapi.com/v1'),
     ModelProviderConfig('deepseek', 'https://api.deepseek.com'),
     ModelProviderConfig(
       'qwen',

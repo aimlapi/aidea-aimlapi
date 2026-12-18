@@ -290,7 +290,7 @@ while read -r line; do :; done
         }
         expect(f.contents, isNot(contains('private-')));
         expect(f.memory.data, isEmpty);
-        expect(ModelProviderConfig.presets.length, 12);
+        expect(ModelProviderConfig.presets.length, 13);
       },
     );
     test(

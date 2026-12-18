@@ -212,6 +212,7 @@ private func handleStorage(_ call: FlutterMethodCall, result: @escaping FlutterR
       "anthropic": "https://platform.claude.com/docs/en/get-api-key",
       "gemini": "https://aistudio.google.com/apikey",
       "openrouter": "https://openrouter.ai/settings/keys",
+      "aimlapi": "https://aimlapi.com/app/keys",
       "deepseek": "https://api-docs.deepseek.com/zh-cn/",
       "qwen": "https://help.aliyun.com/zh/model-studio/get-api-key",
       "kimi": "https://platform.moonshot.cn/console/api-keys",

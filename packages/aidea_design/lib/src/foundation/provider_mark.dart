@@ -15,6 +15,7 @@ enum AideaProvider {
   doubao('豆包'),
   miniMax('MiniMax'),
   openRouter('OpenRouter'),
+  aimlApi('AI/ML API'),
   custom('Custom');
 
   const AideaProvider(this.label);
@@ -25,7 +26,8 @@ enum AideaProvider {
     deepSeek => 'deepseek.png',
     glm => 'zai.png',
     doubao => 'doubao.png',
-    custom => null,
+    // No bundled mark yet; the generic server icon is used instead.
+    aimlApi || custom => null,
     _ => '${name.toLowerCase()}.webp',
   };
   bool get padded => switch (this) {
